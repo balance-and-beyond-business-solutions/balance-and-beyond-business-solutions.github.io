@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Balance &amp; Beyond Business Solutions | Remote Bookkeeping</title>
+  <meta name="description" content="Remote bookkeeping, reconciliations, AP/AR, payroll support and month-end reporting for U.S. small businesses. QuickBooks Online and Xero.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --dark: #584A28;
+      --wood: #997748;
+      --cream: #F6EDE3;
+      --beige: #F0E4D6;
+      --ink: #3A3119;
+      --line: rgba(88, 74, 40, 0.18);
+      --serif: "Newsreader", Georgia, "Times New Roman", serif;
+      --sans: "Hanken Grotesk", "Segoe UI", Helvetica, Arial, sans-serif;
+      --wrap: 1120px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--cream);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 1.0625rem;
+      line-height: 1.6;
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+    a:focus-visible, .btn:focus-visible { outline: 2px solid var(--wood); outline-offset: 3px; }
+    .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 1.5rem; }
+
+    h1, h2, h3 { font-family: var(--serif); font-weight: 400; color: var(--dark); line-height: 1.12; }
+    h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); letter-spacing: -0.015em; }
+    h2 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -0.01em; }
+    h3 { font-size: 1.5rem; }
+    .soft { font-style: italic; color: var(--wood); display: block; }
+    .lede { font-size: 1.2rem; max-width: 34em; }
+
+    .btn {
+      display: inline-block; text-decoration: none; font-weight: 600;
+      padding: 0.9rem 1.6rem; border-radius: 999px; border: 1.5px solid var(--dark);
+      transition: background 0.2s, color 0.2s;
+    }
+    .btn-solid { background: var(--dark); color: var(--cream); }
+    .btn-solid:hover { background: var(--wood); border-color: var(--wood); }
+    .btn-line { color: var(--dark); }
+    .btn-line:hover { background: var(--dark); color: var(--cream); }
+
+    /* Header */
+    header { border-bottom: 1px solid var(--line); background: var(--cream); position: sticky; top: 0; z-index: 10; }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 72px; gap: 1rem; }
+    .brand { font-family: var(--serif); font-size: 1.35rem; color: var(--dark); text-decoration: none; }
+    .brand span { color: var(--wood); }
+    .nav-links { display: flex; gap: 1.8rem; align-items: center; list-style: none; }
+    .nav-links a { text-decoration: none; font-weight: 500; }
+    .nav-links a:hover { color: var(--wood); }
+    .nav .btn { padding: 0.6rem 1.2rem; font-size: 0.95rem; }
+
+    /* Hero */
+    .hero { padding: 5rem 0 4.5rem; }
+    .hero-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 4rem; align-items: center; }
+    .hero p.lede { margin: 1.6rem 0 2.2rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.9rem; }
+    .portrait { justify-self: center; text-align: center; }
+    .arch {
+      width: min(300px, 75vw); aspect-ratio: 2 / 3; overflow: hidden;
+      border-radius: 999px 999px 18px 18px;
+      border: 10px solid var(--beige); outline: 1.5px solid var(--wood);
+    }
+    .arch img { width: 100%; height: 100%; object-fit: cover; }
+    .portrait figcaption { font-family: var(--serif); font-style: italic; margin-top: 1rem; color: var(--dark); }
+
+    /* Tools strip */
+    .strip { background: var(--dark); color: var(--cream); overflow: hidden; padding: 1rem 0; }
+    .strip-track { display: flex; width: max-content; animation: slide 40s linear infinite; }
+    .strip-track span { font-family: var(--serif); font-size: 1.25rem; padding: 0 1.5rem; white-space: nowrap; }
+    .strip-track span::after { content: "✦"; color: var(--wood); margin-left: 3rem; font-size: 0.9rem; }
+    @keyframes slide { to { transform: translateX(-50%); } }
+
+    section.block { padding: 6rem 0; }
+    .beige { background: var(--beige); }
+
+    /* Problem */
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+    .two-col p + p { margin-top: 1rem; }
+
+    /* Services */
+    .section-head { max-width: 40rem; margin-bottom: 3.5rem; }
+    .section-head p { margin-top: 1rem; }
+    .services { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
+    .service { padding: 2rem 2rem 2.4rem 0; border-bottom: 1px solid var(--line); }
+    .service:not(:nth-child(3n)) { border-right: 1px solid var(--line); }
+    .service:not(:nth-child(3n+1)) { padding-left: 2rem; }
+    .service h3 { margin-bottom: 0.6rem; }
+
+    /* Process */
+    .steps { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; counter-reset: step; }
+    .steps li { counter-increment: step; border-top: 2px solid var(--wood); padding-top: 1.2rem; }
+    .steps li::before { content: counter(step); font-family: var(--serif); font-size: 2.6rem; color: var(--wood); display: block; line-height: 1; margin-bottom: 0.8rem; }
+    .steps h3 { font-size: 1.3rem; margin-bottom: 0.5rem; }
+
+    /* About */
+    .about-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 4rem; align-items: start; }
+    .about-grid p + p { margin-top: 1rem; }
+    .facts { list-style: none; margin-top: 2rem; }
+    .facts li { padding: 0.9rem 0; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; gap: 1rem; }
+    .facts li strong { color: var(--dark); font-weight: 600; }
+    .industries { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.5rem; list-style: none; }
+    .industries li { border: 1px solid var(--wood); border-radius: 999px; padding: 0.35rem 1rem; font-size: 0.95rem; }
+
+    /* Contact */
+    .contact { background: var(--dark); color: var(--cream); text-align: center; padding: 6rem 0; }
+    .contact h2 { color: var(--cream); }
+    .contact .soft { color: #D9BF95; }
+    .contact p { max-width: 32rem; margin: 1.3rem auto 2.2rem; }
+    .contact .actions { justify-content: center; }
+    .contact .btn-solid { background: var(--cream); color: var(--dark); border-color: var(--cream); }
+    .contact .btn-solid:hover { background: var(--beige); }
+    .contact .btn-line { color: var(--cream); border-color: var(--cream); }
+    .contact .btn-line:hover { background: var(--cream); color: var(--dark); }
+
+    footer { padding: 2rem 0; font-size: 0.95rem; }
+    .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+
+    @media (max-width: 900px) {
+      .hero-grid, .two-col, .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .portrait { order: -1; }
+      .services { grid-template-columns: 1fr; }
+      .service { padding: 1.8rem 0 !important; border-right: none !important; }
+      .steps { grid-template-columns: 1fr 1fr; }
+      .nav-links li:not(:last-child) { display: none; }
+      section.block { padding: 4rem 0; }
+      .hero { padding: 3rem 0; }
+    }
+    @media (max-width: 520px) {
+      .steps { grid-template-columns: 1fr; }
+      .brand { font-size: 1.1rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .strip-track { animation: none; }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <nav class="wrap nav" aria-label="Main">
+      <a class="brand" href="#">Balance <span>&amp;</span> Beyond</a>
+      <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">How it works</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a class="btn btn-solid" href="#contact">Book a free call</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Books that balance.<span class="soft">Evenings that are yours again.</span></h1>
+          <p class="lede">Remote bookkeeping and finance support for U.S. small businesses. Clean, reconciled books every month, so you always know where your money is going.</p>
+          <div class="actions">
+            <a class="btn btn-solid" href="#contact">Book a free call</a>
+            <a class="btn btn-line" href="#services">See my services</a>
+          </div>
+        </div>
+        <figure class="portrait">
+          <div class="arch"><img src="photo.jpg" alt="Mary Gold Lozadas, founder of Balance and Beyond Business Solutions"></div>
+          <figcaption>Mary Gold Lozadas, founder &amp; bookkeeper</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="strip" aria-label="Tools I work with">
+      <div class="strip-track">
+        <span>QuickBooks Online</span><span>Xero</span><span>Wave</span><span>Gusto</span><span>ADP</span><span>Rippling</span><span>Wagepoint</span><span>BILL.com</span><span>Stripe</span><span>Square</span><span>PayPal</span>
+        <span aria-hidden="true">QuickBooks Online</span><span aria-hidden="true">Xero</span><span aria-hidden="true">Wave</span><span aria-hidden="true">Gusto</span><span aria-hidden="true">ADP</span><span aria-hidden="true">Rippling</span><span aria-hidden="true">Wagepoint</span><span aria-hidden="true">BILL.com</span><span aria-hidden="true">Stripe</span><span aria-hidden="true">Square</span><span aria-hidden="true">PayPal</span>
+      </div>
+    </div>
+
+    <section class="block">
+      <div class="wrap two-col">
+        <h2>Behind on your books?<span class="soft">You’re not the only one.</span></h2>
+        <div>
+          <p>Uncategorized transactions pile up. Bank statements go unreconciled. Tax season arrives and nobody is sure what the numbers say.</p>
+          <p>I take that work off your plate. Every transaction reviewed, every account reconciled, and clear monthly reports you can actually use to make decisions.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block beige" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>What I can do for you</h2>
+          <p>Ongoing monthly support or a one-time cleanup, in QuickBooks Online or Xero.</p>
+        </div>
+        <div class="services">
+          <div class="service">
+            <h3>Monthly bookkeeping</h3>
+            <p>Transaction categorization and review, kept current every month.</p>
+          </div>
+          <div class="service">
+            <h3>Reconciliations</h3>
+            <p>Bank and credit card accounts reconciled, with discrepancies investigated and resolved.</p>
+          </div>
+          <div class="service">
+            <h3>Cleanup &amp; catch-up</h3>
+            <p>Months or years behind? I’ll bring your books up to date and fix past errors.</p>
+          </div>
+          <div class="service">
+            <h3>Accounts payable &amp; receivable</h3>
+            <p>Bills tracked, invoices monitored, and overdue payments followed up.</p>
+          </div>
+          <div class="service">
+            <h3>Payroll support</h3>
+            <p>Payroll journal entries recorded accurately from Gusto, ADP, Rippling and more.</p>
+          </div>
+          <div class="service">
+            <h3>Month-end close &amp; reports</h3>
+            <p>Profit &amp; Loss and Balance Sheet reports prepared and reviewed each month.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="process">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>How we’ll work together</h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>Free call</h3>
+            <p>We talk about your business, your current books and what you need.</p>
+          </li>
+          <li>
+            <h3>Review &amp; cleanup</h3>
+            <p>I review your accounts and fix anything that’s behind or out of balance.</p>
+          </li>
+          <li>
+            <h3>Monthly bookkeeping</h3>
+            <p>Transactions categorized and accounts reconciled. I follow up with you on anything unclear.</p>
+          </li>
+          <li>
+            <h3>Reports by the 14th</h3>
+            <p>Your monthly financial reports, finalized and in your inbox.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="block beige" id="about">
+      <div class="wrap about-grid">
+        <div>
+          <h2>Hi, I’m Mary Gold.</h2>
+          <ul class="facts">
+            <li><span>Experience</span><strong>4+ years with U.S. businesses</strong></li>
+            <li><span>Software</span><strong>QuickBooks Online, Xero</strong></li>
+            <li><span>Degree</span><strong>BSBA, Financial Management</strong></li>
+          </ul>
+        </div>
+        <div>
+          <p class="lede">I’m a remote bookkeeper who has spent the past several years keeping the books clean for U.S.-based firms and service businesses.</p>
+          <p>My work covers reconciliations, accounts payable and receivable, payroll entries, month-end closing and financial reporting. I’ve also handled cleanup and catch-up projects, supported business owners and managing partners directly, and worked with clients to track down missing information until the numbers are right.</p>
+          <p>I started Balance &amp; Beyond Business Solutions to give small business owners a bookkeeper they can rely on, so they can spend less time on spreadsheets and more time running their business.</p>
+          <ul class="industries" aria-label="Industries I’ve worked with">
+            <li>Healthcare</li><li>HR consulting</li><li>IT services</li><li>Food businesses</li><li>Real estate media</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <h2>Ready for books you don’t have to worry about?<span class="soft">Let’s talk.</span></h2>
+        <p>Send me a message and we’ll set up a free call to see if we’re a good fit. No pressure, just a plan for your books.</p>
+        <div class="actions">
+          <a class="btn btn-solid" href="mailto:marygold2890@gmail.com?subject=Bookkeeping%20inquiry">Email me</a>
+          <a class="btn btn-line" href="https://wa.me/639632686232" target="_blank" rel="noopener">Message on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <span>© 2026 Balance &amp; Beyond Business Solutions</span>
+      <a href="mailto:marygold2890@gmail.com">marygold2890@gmail.com</a>
+    </div>
+  </footer>
+
+</body>
+</html>
